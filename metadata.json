@@ -1,0 +1,8 @@
+{
+  "name": "AllJobAssam",
+  "description": "Assam's leading education and employment news portal for Govt Jobs, Admit Cards, and Results.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
